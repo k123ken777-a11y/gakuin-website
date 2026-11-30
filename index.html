@@ -236,10 +236,17 @@ body { min-height: 100vh; }
 }
 .celebrate-trophy { font-size: 52px; line-height: 1; animation: celeBounce 1.4s ease-in-out infinite; }
 @keyframes celeBounce { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+/* 1行に収まらないので「WE ARE」を小さく上に載せる */
+.celebrate-lead {
+  font-family: 'Quicksand', 'Noto Sans JP', sans-serif;
+  margin-top: 10px; font-size: 17px; font-weight: 700;
+  letter-spacing: 4px; color: #b4531a;
+}
 .celebrate-main {
   /* ロゴと同じ Quicksand で、英字を大きめに */
   font-family: 'Quicksand', 'Noto Sans JP', sans-serif;
-  margin-top: 10px; font-size: 38px; font-weight: 700; letter-spacing: 1.5px;
+  margin-top: 1px; font-size: 36px; font-weight: 700; letter-spacing: 1px;
+  line-height: 1.1;
   background: linear-gradient(95deg, #e2557f 0%, #ec6d57 55%, #e07f2c 100%);
   -webkit-background-clip: text; background-clip: text;
   color: #c2456d; -webkit-text-fill-color: transparent;
@@ -444,6 +451,7 @@ body { min-height: 100vh; }
     <div class="celebrate-pieces" id="celebratePieces" aria-hidden="true"></div>
     <div class="celebrate-card" role="status">
       <div class="celebrate-trophy">🏆</div>
+      <div class="celebrate-lead">WE ARE</div>
       <div class="celebrate-main">CHAMPIONS!</div>
       <div class="celebrate-sub">2026 チャンピオンシップ 優勝</div>
       <div class="celebrate-team">浜松学院興誠中学校 女子バスケットボール部</div>
