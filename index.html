@@ -442,8 +442,8 @@ body { min-height: 100vh; }
     <div class="celebrate-pieces" id="celebratePieces" aria-hidden="true"></div>
     <div class="celebrate-card" role="status">
       <div class="celebrate-trophy">🏆</div>
-      <div class="celebrate-main">優勝おめでとう！</div>
-      <div class="celebrate-sub">2026 新人戦 西部地区大会</div>
+      <div class="celebrate-main">チャンピオン！</div>
+      <div class="celebrate-sub">2026 チャンピオンシップ 優勝</div>
       <div class="celebrate-team">浜松学院興誠中学校 女子バスケットボール部</div>
       <button class="celebrate-close" type="button" onclick="event.stopPropagation();hideCelebrate()">閉じる</button>
     </div>
@@ -451,14 +451,14 @@ body { min-height: 100vh; }
 
   <!-- 戦績の帯。不要になったらこの div ごと消せばよい。
        文言を変えるときは下の2か所（表示文字と、押したときの検索語）を直す。
-       検索語は空白区切りのAND検索。「決勝」は「準決勝」にも含まれてしまうため、
-       相手名を足して決勝の5本だけに絞っている -->
-  <div class="trophy-bar" onclick="showTournament('西部地区大会 決勝 開誠館')"
+       検索語は空白区切りのAND検索。語が他の大会名にも含まれる場合は、
+       相手名や回戦を足して絞り込むこと（例「決勝」は「準決勝」にも一致する） -->
+  <div class="trophy-bar" onclick="showTournament('チャンピオンシップ')"
        role="button" tabindex="0"
        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
     <span class="trophy-icon">🏆</span>
-    <span class="trophy-text">2026 新人戦 西部地区大会 <b>優勝</b></span>
-    <span class="trophy-go">決勝を見る ›</span>
+    <span class="trophy-text">2026 チャンピオンシップ <b>優勝</b></span>
+    <span class="trophy-go">試合を見る ›</span>
   </div>
 
   <!-- Player -->
@@ -668,7 +668,7 @@ function setFilter(el, t) {
 // ─── 優勝のお祝い ─────────────────────────────────
 // この日を過ぎると、ヘッダー下の帯もお祝い表示も自動で出なくなる。
 // 次の大会で出したくなったら、この日付と文言を直すだけでよい。
-const CELEBRATE_UNTIL = '2026-11-23';
+const CELEBRATE_UNTIL = '2026-12-06';
 
 function withinCelebration() {
   const t = new Date();
