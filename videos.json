@@ -1,5 +1,145 @@
 [
   {
+    "id": "9B12bSwWzSA",
+    "title": "八王子遠征 vs 相模女子 ①",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 相模女子"
+  },
+  {
+    "id": "OYSoBhUUG2Q",
+    "title": "八王子遠征 vs 相模女子 ②",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 相模女子"
+  },
+  {
+    "id": "dGj6bJwtX3c",
+    "title": "八王子遠征 vs 横浜AFT ①",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 横浜AFT"
+  },
+  {
+    "id": "VDbUlAjFTsA",
+    "title": "八王子遠征 vs 横浜AFT ②",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 横浜AFT"
+  },
+  {
+    "id": "0kWABHo4AG0",
+    "title": "八王子遠征 vs 八王子一中 ①",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 八王子一中"
+  },
+  {
+    "id": "C0LtKO3hy9I",
+    "title": "八王子遠征 vs 八王子一中 ②",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 八王子一中"
+  },
+  {
+    "id": "PwLGkUt1bgA",
+    "title": "八王子遠征 vs 八王子椚田 ①",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 八王子椚田"
+  },
+  {
+    "id": "xDSewEZpl2s",
+    "title": "八王子遠征 vs 八王子椚田 ②",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 八王子椚田"
+  },
+  {
+    "id": "2mgGtDWxY-U",
+    "title": "八王子遠征 vs 埼玉SIS ①",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 埼玉SIS"
+  },
+  {
+    "id": "oygcN9Kdz-I",
+    "title": "八王子遠征 vs 埼玉SIS ②",
+    "date": "2026-12-13",
+    "tag": "遠征",
+    "team": "vs 埼玉SIS"
+  },
+  {
+    "id": "c4oO2VV6hKY",
+    "title": "八王子遠征 vs 八王子一中 ①",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 八王子一中"
+  },
+  {
+    "id": "ilM5mLucnBI",
+    "title": "八王子遠征 vs 八王子一中 ②",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 八王子一中"
+  },
+  {
+    "id": "az2e4kveuhE",
+    "title": "八王子遠征 vs 秦野アース ①",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 秦野アース"
+  },
+  {
+    "id": "CXQuiO-Mf04",
+    "title": "八王子遠征 vs 秦野アース ②",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 秦野アース"
+  },
+  {
+    "id": "y4W8A3SpRrQ",
+    "title": "八王子遠征 vs 茨城ボンズ ①",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 茨城ボンズ"
+  },
+  {
+    "id": "tej_vvjQtE0",
+    "title": "八王子遠征 vs 茨城ボンズ ②",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 茨城ボンズ"
+  },
+  {
+    "id": "wszoUcMer1w",
+    "title": "八王子遠征 vs 埼玉SIS ①",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 埼玉SIS"
+  },
+  {
+    "id": "Ld2ZqvhGV2M",
+    "title": "八王子遠征 vs 埼玉SIS ②",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 埼玉SIS"
+  },
+  {
+    "id": "5n3tN9_-GYo",
+    "title": "八王子遠征 vs 愛知ポラリス ①",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 愛知ポラリス"
+  },
+  {
+    "id": "Z3gwhhLU2xc",
+    "title": "八王子遠征 vs 愛知ポラリス ②",
+    "date": "2026-12-12",
+    "tag": "遠征",
+    "team": "vs 愛知ポラリス"
+  },
+  {
     "id": "FSX3UqYya4s",
     "title": "練習試合 vs ガルズ ①",
     "date": "2026-12-06",
@@ -2976,17 +3116,17 @@
   },
   {
     "id": "jGTj9b-v7bs",
-    "title": "八王子遠征 vs ボンズ茨城 ①",
+    "title": "八王子遠征 vs 茨城ボンズ ①",
     "date": "2026-04-01",
     "tag": "遠征",
-    "team": "vs ボンズ茨城"
+    "team": "vs 茨城ボンズ"
   },
   {
     "id": "qcb5sCYcr28",
-    "title": "八王子遠征 vs ボンズ茨城 ②",
+    "title": "八王子遠征 vs 茨城ボンズ ②",
     "date": "2026-04-01",
     "tag": "遠征",
-    "team": "vs ボンズ茨城"
+    "team": "vs 茨城ボンズ"
   },
   {
     "id": "-bGPGlHSAaA",
